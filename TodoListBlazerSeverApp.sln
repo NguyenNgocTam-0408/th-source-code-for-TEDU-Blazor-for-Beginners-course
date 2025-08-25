@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35013.160
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TodoListBlazerSeverApp", "TodoListBlazerSeverApp\TodoListBlazerSeverApp.csproj", "{61626304-3F0D-40BD-A28C-E60D4BFB1210}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{61626304-3F0D-40BD-A28C-E60D4BFB1210}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{61626304-3F0D-40BD-A28C-E60D4BFB1210}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{61626304-3F0D-40BD-A28C-E60D4BFB1210}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{61626304-3F0D-40BD-A28C-E60D4BFB1210}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B667A91D-1210-4C33-B0B0-0FCA55058E18}
+	EndGlobalSection
+EndGlobal
